@@ -4,21 +4,20 @@ import java.util.Scanner;
 
 public class AddressGenerator {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
         StringBuilder billingAddress = new StringBuilder();
         StringBuilder shippingAddress = new StringBuilder();
 
         System.out.println("Please provide the following information:");
-        String name = getInput(scanner, "Full name: ");
-        String billingStreet = getInput(scanner, "Billing Street: ");
-        String billingCity = getInput(scanner, "Billing City: ");
-        String billingState = getInput(scanner, "Billing State: ");
-        String billingZip = getInput(scanner, "Billing Zip: ");
+        String name = getInput( "Full name: ");
+        String billingStreet = getInput( "Billing Street: ");
+        String billingCity = getInput( "Billing City: ");
+        String billingState = getInput("Billing State: ");
+        String billingZip = getInput("Billing Zip: ");
 
-        String shippingStreet = getInput(scanner, "Shipping Street: ");
-        String shippingCity = getInput(scanner, "Shipping City: ");
-        String shippingState = getInput(scanner, "Shipping State: ");
-        String shippingZip = getInput(scanner, "Shipping Zip: ");
+        String shippingStreet = getInput("Shipping Street: ");
+        String shippingCity = getInput("Shipping City: ");
+        String shippingState = getInput("Shipping State: ");
+        String shippingZip = getInput("Shipping Zip: ");
 
         billingAddress.append(billingStreet).append("\n");
         billingAddress.append(billingCity).append(", ");
@@ -47,7 +46,8 @@ public class AddressGenerator {
 
     }
 
-    public static String getInput(Scanner scanner, String prompt) {
+    public static String getInput( String prompt) {
+        Scanner scanner = new Scanner(System.in);
         System.out.print(prompt);
         return scanner.nextLine();
     }
